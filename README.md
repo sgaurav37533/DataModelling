@@ -303,13 +303,6 @@ This project explores concepts using:
 4. **Schema Selection**: Star for performance, Snowflake for normalization
 5. **Track Changes**: SCD Type 1 for non-critical changes, Type 2 for history
 
-## 📚 Additional Resources
-
-- [Kimball Group - Dimensional Modeling Techniques](https://www.kimballgroup.com/)
-- [Databricks Medallion Architecture](https://www.databricks.com/glossary/medallion-architecture)
-- [Star Schema vs Snowflake Schema](https://www.databricks.com/glossary/star-schema)
-- [Slowly Changing Dimensions](https://en.wikipedia.org/wiki/Slowly_changing_dimension)
-
 ## 🤝 Contributing
 
 This is a learning project. Feel free to explore, experiment, and expand on these concepts.
